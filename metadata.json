@@ -1,0 +1,6 @@
+{
+  "name": "أفق 70 — لانشر شاشة السيارة",
+  "description": "نموذج أولي للانشر أندرويد لشاشات السيارات الحديثة مستوحى من واجهة UI70 مع خريطة تجريبية ومشغل وسائط ولوحة سيارة تفاعلية.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
